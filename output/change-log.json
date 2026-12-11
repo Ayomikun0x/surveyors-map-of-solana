@@ -1,0 +1,20 @@
+{
+  "from_utc": "2026-12-11T09:36:03.279623+00:00",
+  "to_utc": "2026-12-11T09:38:10.867570+00:00",
+  "total_mapped_old_usd": 44778788217,
+  "total_mapped_new_usd": 44827161090,
+  "total_change_pct": 0.11,
+  "entries": [
+    {
+      "type": "grew",
+      "symbol": "FIGHT",
+      "pct": 1.13,
+      "detail": "FIGHT grew +1.1% ($70M \u2192 $71M)."
+    },
+    {
+      "type": "overtook",
+      "symbol": "GRASS",
+      "detail": "GRASS overtook SPX (now #13 vs #14)."
+    }
+  ]
+}

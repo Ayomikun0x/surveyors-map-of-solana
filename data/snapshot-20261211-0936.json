@@ -1,0 +1,1229 @@
+{
+  "survey": "Surveyor's Map of Solana",
+  "sheet": "SOL-2026-12",
+  "surveyed_at_utc": "2026-12-11T09:36:03.279623+00:00",
+  "source": "CoinGecko Pro API",
+  "endpoint": "GET /coins/markets",
+  "params": {
+    "vs_currency": "usd",
+    "category": "solana-ecosystem",
+    "order": "market_cap_desc",
+    "per_page": "250",
+    "page": "1",
+    "sparkline": "false",
+    "price_change_percentage": "24h"
+  },
+  "boundary": "CoinGecko category 'solana-ecosystem', top 250 by market cap, excluding fiat-pegged/tokenised instruments, wrapped/bridged representations, and multichain majors whose primary market is not Solana. Every exclusion is listed below.",
+  "parcels_named": [
+    {
+      "id": "solana",
+      "symbol": "SOL",
+      "name": "Solana",
+      "market_cap_usd": 33845393168,
+      "volume_24h_usd": 2441697148,
+      "price_usd": 56.96,
+      "change_24h_pct": -4.39761,
+      "turnover": 0.07214267347641763,
+      "surveyed": true
+    },
+    {
+      "id": "pump-fun",
+      "symbol": "PUMP",
+      "name": "Pump.fun",
+      "market_cap_usd": 819512897,
+      "volume_24h_usd": 51045858,
+      "price_usd": 0.00234289,
+      "change_24h_pct": -5.73987,
+      "turnover": 0.062288047188597206,
+      "surveyed": true
+    },
+    {
+      "id": "jupiter-exchange-solana",
+      "symbol": "JUP",
+      "name": "Jupiter",
+      "market_cap_usd": 630237250,
+      "volume_24h_usd": 36674382,
+      "price_usd": 0.189867,
+      "change_24h_pct": -5.32716,
+      "turnover": 0.05819139062313438,
+      "surveyed": true
+    },
+    {
+      "id": "render-token",
+      "symbol": "RENDER",
+      "name": "Render",
+      "market_cap_usd": 595214745,
+      "volume_24h_usd": 21121792,
+      "price_usd": 1.069,
+      "change_24h_pct": -3.28555,
+      "turnover": 0.035486002619105145,
+      "surveyed": true
+    },
+    {
+      "id": "jito-staked-sol",
+      "symbol": "JITOSOL",
+      "name": "Jito Staked SOL",
+      "market_cap_usd": 571057185,
+      "volume_24h_usd": 10251153,
+      "price_usd": 74.86,
+      "change_24h_pct": -4.36897,
+      "turnover": 0.017951184696152627,
+      "surveyed": true
+    },
+    {
+      "id": "jupiter-perpetuals-liquidity-provider-token",
+      "symbol": "JLP",
+      "name": "Jupiter Perpetuals Liquidity Provider Token",
+      "market_cap_usd": 569604282,
+      "volume_24h_usd": 5281143,
+      "price_usd": 3.21,
+      "change_24h_pct": -2.27867,
+      "turnover": 0.009271599892923558,
+      "surveyed": true
+    },
+    {
+      "id": "binance-staked-sol",
+      "symbol": "BNSOL",
+      "name": "Binance Staked SOL",
+      "market_cap_usd": 509565721,
+      "volume_24h_usd": 1392556,
+      "price_usd": 65.17,
+      "change_24h_pct": -4.39425,
+      "turnover": 0.0027328290397304806,
+      "surveyed": true
+    },
+    {
+      "id": "pyth-network",
+      "symbol": "PYTH",
+      "name": "Pyth Network",
+      "market_cap_usd": 319957539,
+      "volume_24h_usd": 11100947,
+      "price_usd": 0.04062975,
+      "change_24h_pct": -3.29396,
+      "turnover": 0.03469506308460511,
+      "surveyed": true
+    },
+    {
+      "id": "raydium",
+      "symbol": "RAY",
+      "name": "Raydium",
+      "market_cap_usd": 309150784,
+      "volume_24h_usd": 12165499,
+      "price_usd": 1.15,
+      "change_24h_pct": -3.08059,
+      "turnover": 0.03935134448826111,
+      "surveyed": true
+    },
+    {
+      "id": "drift-staked-sol",
+      "symbol": "DSOL",
+      "name": "Drift Staked SOL",
+      "market_cap_usd": 294395677,
+      "volume_24h_usd": 0.0,
+      "price_usd": 128.92,
+      "change_24h_pct": null,
+      "turnover": null,
+      "surveyed": false
+    },
+    {
+      "id": "jupiter-staked-sol",
+      "symbol": "JUPSOL",
+      "name": "Jupiter Staked SOL",
+      "market_cap_usd": 272527304,
+      "volume_24h_usd": 927595,
+      "price_usd": 69.67,
+      "change_24h_pct": -4.41639,
+      "turnover": 0.003403677306403031,
+      "surveyed": true
+    },
+    {
+      "id": "official-trump",
+      "symbol": "TRUMP",
+      "name": "Official Trump",
+      "market_cap_usd": 227398353,
+      "volume_24h_usd": 55269424,
+      "price_usd": 0.724503,
+      "change_24h_pct": -5.90965,
+      "turnover": 0.24305111831658693,
+      "surveyed": true
+    },
+    {
+      "id": "spx6900",
+      "symbol": "SPX",
+      "name": "SPX6900",
+      "market_cap_usd": 222284347,
+      "volume_24h_usd": 3076303,
+      "price_usd": 0.238762,
+      "change_24h_pct": -5.01137,
+      "turnover": 0.013839494510155499,
+      "surveyed": true
+    },
+    {
+      "id": "grass",
+      "symbol": "GRASS",
+      "name": "Grass",
+      "market_cap_usd": 221998275,
+      "volume_24h_usd": 20547008,
+      "price_usd": 0.302482,
+      "change_24h_pct": 8.9197,
+      "turnover": 0.0925548092659729,
+      "surveyed": true
+    },
+    {
+      "id": "dfdv-staked-sol",
+      "symbol": "DFDVSOL",
+      "name": "DFDV Staked SOL",
+      "market_cap_usd": 215565946,
+      "volume_24h_usd": 0.0,
+      "price_usd": 116.55,
+      "change_24h_pct": null,
+      "turnover": null,
+      "surveyed": false
+    },
+    {
+      "id": "pudgy-penguins",
+      "symbol": "PENGU",
+      "name": "Pudgy Penguins",
+      "market_cap_usd": 200820384,
+      "volume_24h_usd": 55298567,
+      "price_usd": 0.0031947,
+      "change_24h_pct": -5.13977,
+      "turnover": 0.27536331670394576,
+      "surveyed": true
+    },
+    {
+      "id": "bonk",
+      "symbol": "BONK",
+      "name": "Bonk",
+      "market_cap_usd": 161323579,
+      "volume_24h_usd": 13779637,
+      "price_usd": 1.83e-06,
+      "change_24h_pct": -2.66864,
+      "turnover": 0.08541613746369958,
+      "surveyed": true
+    },
+    {
+      "id": "soon-2",
+      "symbol": "SOON",
+      "name": "SOON",
+      "market_cap_usd": 149896622,
+      "volume_24h_usd": 5358683,
+      "price_usd": 0.230347,
+      "change_24h_pct": 4.44144,
+      "turnover": 0.035749191199251976,
+      "surveyed": true
+    },
+    {
+      "id": "backpack",
+      "symbol": "BP",
+      "name": "Backpack",
+      "market_cap_usd": 147701477,
+      "volume_24h_usd": 2233698,
+      "price_usd": 0.59081,
+      "change_24h_pct": -6.17206,
+      "turnover": 0.015123057977273984,
+      "surveyed": true
+    },
+    {
+      "id": "geodnet",
+      "symbol": "GEOD",
+      "name": "Geodnet",
+      "market_cap_usd": 143518096,
+      "volume_24h_usd": 758125,
+      "price_usd": 0.190382,
+      "change_24h_pct": 4.84513,
+      "turnover": 0.005282434906327074,
+      "surveyed": true
+    },
+    {
+      "id": "zebec-network",
+      "symbol": "ZBCN",
+      "name": "Zebec Network",
+      "market_cap_usd": 130777522,
+      "volume_24h_usd": 7015358,
+      "price_usd": 0.00130779,
+      "change_24h_pct": -2.46173,
+      "turnover": 0.05364345410979725,
+      "surveyed": true
+    },
+    {
+      "id": "msol",
+      "symbol": "MSOL",
+      "name": "Marinade Staked SOL",
+      "market_cap_usd": 124876316,
+      "volume_24h_usd": 659411,
+      "price_usd": 81.03,
+      "change_24h_pct": -4.2491,
+      "turnover": 0.005280512919679662,
+      "surveyed": true
+    },
+    {
+      "id": "collector-crypt",
+      "symbol": "CARDS",
+      "name": "Collector Crypt",
+      "market_cap_usd": 116538259,
+      "volume_24h_usd": 2372452,
+      "price_usd": 0.129999,
+      "change_24h_pct": -3.42442,
+      "turnover": 0.020357709308150895,
+      "surveyed": true
+    },
+    {
+      "id": "dogwifcoin",
+      "symbol": "WIF",
+      "name": "dogwifhat",
+      "market_cap_usd": 114015032,
+      "volume_24h_usd": 27106231,
+      "price_usd": 0.114138,
+      "change_24h_pct": -3.87249,
+      "turnover": 0.23774260748354656,
+      "surveyed": true
+    },
+    {
+      "id": "kamino",
+      "symbol": "KMNO",
+      "name": "Kamino",
+      "market_cap_usd": 111193886,
+      "volume_24h_usd": 2765382,
+      "price_usd": 0.01797023,
+      "change_24h_pct": -4.92287,
+      "turnover": 0.024869910563248054,
+      "surveyed": true
+    },
+    {
+      "id": "socean-staked-sol",
+      "symbol": "INF",
+      "name": "Sanctum Infinity",
+      "market_cap_usd": 103649235,
+      "volume_24h_usd": 190569,
+      "price_usd": 84.13,
+      "change_24h_pct": -3.96176,
+      "turnover": 0.001838595335508265,
+      "surveyed": true
+    },
+    {
+      "id": "axycoin",
+      "symbol": "AXYC",
+      "name": "AxyCoin",
+      "market_cap_usd": 102458310,
+      "volume_24h_usd": 89589,
+      "price_usd": 1.018,
+      "change_24h_pct": -0.99969,
+      "turnover": 0.000874394668426602,
+      "surveyed": true
+    },
+    {
+      "id": "bc-token",
+      "symbol": "BC",
+      "name": "BCGame Coin",
+      "market_cap_usd": 94919783,
+      "volume_24h_usd": 73690,
+      "price_usd": 0.0295621,
+      "change_24h_pct": -2.99697,
+      "turnover": 0.0007763397436338429,
+      "surveyed": true
+    },
+    {
+      "id": "phantom-staked-sol",
+      "symbol": "PSOL",
+      "name": "Phantom Staked SOL",
+      "market_cap_usd": 94714067,
+      "volume_24h_usd": 101303,
+      "price_usd": 63.21,
+      "change_24h_pct": -4.35891,
+      "turnover": 0.0010695665724078768,
+      "surveyed": true
+    },
+    {
+      "id": "meteora",
+      "symbol": "MET",
+      "name": "Meteora",
+      "market_cap_usd": 94511267,
+      "volume_24h_usd": 5109431,
+      "price_usd": 0.165075,
+      "change_24h_pct": -2.1909,
+      "turnover": 0.05406160727905594,
+      "surveyed": true
+    },
+    {
+      "id": "debridge",
+      "symbol": "DBR",
+      "name": "deBridge",
+      "market_cap_usd": 86467493,
+      "volume_24h_usd": 1503091,
+      "price_usd": 0.01323684,
+      "change_24h_pct": 0.08303,
+      "turnover": 0.017383307273636347,
+      "surveyed": true
+    },
+    {
+      "id": "yzy",
+      "symbol": "YZY",
+      "name": "YZY",
+      "market_cap_usd": 86124120,
+      "volume_24h_usd": 199034,
+      "price_usd": 0.288076,
+      "change_24h_pct": -0.03707,
+      "turnover": 0.0023110134536062604,
+      "surveyed": true
+    },
+    {
+      "id": "ozapay",
+      "symbol": "OZA",
+      "name": "Ozapay",
+      "market_cap_usd": 84439937,
+      "volume_24h_usd": 1272.5,
+      "price_usd": 0.092833,
+      "change_24h_pct": 0.1031,
+      "turnover": 1.506988334204939e-05,
+      "surveyed": true
+    },
+    {
+      "id": "jito-governance-token",
+      "symbol": "JTO",
+      "name": "Jito",
+      "market_cap_usd": 81513618,
+      "volume_24h_usd": 25136202,
+      "price_usd": 0.147588,
+      "change_24h_pct": -4.74088,
+      "turnover": 0.3083681305864745,
+      "surveyed": true
+    },
+    {
+      "id": "doublezero",
+      "symbol": "2Z",
+      "name": "DoubleZero",
+      "market_cap_usd": 75415935,
+      "volume_24h_usd": 1905317,
+      "price_usd": 0.01388794,
+      "change_24h_pct": 2.5264,
+      "turnover": 0.025264116927012838,
+      "surveyed": true
+    },
+    {
+      "id": "useless-3",
+      "symbol": "USELESS",
+      "name": "Useless Coin",
+      "market_cap_usd": 74210982,
+      "volume_24h_usd": 5653060,
+      "price_usd": 0.074215,
+      "change_24h_pct": -9.14765,
+      "turnover": 0.0761755180655068,
+      "surveyed": true
+    },
+    {
+      "id": "the-vault-staked-sol",
+      "symbol": "VSOL",
+      "name": "The Vault Staked SOL",
+      "market_cap_usd": 73845746,
+      "volume_24h_usd": 864.77,
+      "price_usd": 67.44,
+      "change_24h_pct": -4.38618,
+      "turnover": 1.1710491759403446e-05,
+      "surveyed": true
+    },
+    {
+      "id": "jpool",
+      "symbol": "JSOL",
+      "name": "JPool Staked SOL",
+      "market_cap_usd": 72852371,
+      "volume_24h_usd": 608.18,
+      "price_usd": 78.98,
+      "change_24h_pct": -5.3132,
+      "turnover": 8.348115396271728e-06,
+      "surveyed": true
+    },
+    {
+      "id": "fight-2",
+      "symbol": "FIGHT",
+      "name": "FIGHT",
+      "market_cap_usd": 69843551,
+      "volume_24h_usd": 43497987,
+      "price_usd": 0.03407002,
+      "change_24h_pct": 18.76187,
+      "turnover": 0.6227917449386272,
+      "surveyed": true
+    },
+    {
+      "id": "non-playable-coin",
+      "symbol": "NPC",
+      "name": "Non-Playable Coin",
+      "market_cap_usd": 65378365,
+      "volume_24h_usd": 895559,
+      "price_usd": 0.00812141,
+      "change_24h_pct": -1.024,
+      "turnover": 0.013698094163107322,
+      "surveyed": true
+    }
+  ],
+  "aggregate_remainder": {
+    "id": "__remainder__",
+    "symbol": "REST",
+    "name": "Remaining 86 parcels (aggregated)",
+    "market_cap_usd": 2493918791,
+    "volume_24h_usd": 246702678.87999997,
+    "price_usd": null,
+    "change_24h_pct": null,
+    "turnover": 0.09892169695753336,
+    "surveyed": true,
+    "parcel_count": 86
+  },
+  "excluded_outside_boundary": [
+    {
+      "id": "tether",
+      "symbol": "USDT",
+      "market_cap_usd": 171806671520,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usd-coin",
+      "symbol": "USDC",
+      "market_cap_usd": 69613314380,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usds",
+      "symbol": "USDS",
+      "market_cap_usd": 7043906938,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "wrapped-bitcoin",
+      "symbol": "WBTC",
+      "market_cap_usd": 5471451502,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "chainlink",
+      "symbol": "LINK",
+      "market_cap_usd": 5399051936,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "coinbase-wrapped-btc",
+      "symbol": "CBBTC",
+      "market_cap_usd": 4962319400,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "ethena-usde",
+      "symbol": "USDE",
+      "market_cap_usd": 4605860117,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "global-dollar",
+      "symbol": "USDG",
+      "market_cap_usd": 2514775872,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "paypal-usd",
+      "symbol": "PYUSD",
+      "market_cap_usd": 2476019199,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "hashnote-usyc",
+      "symbol": "USYC",
+      "market_cap_usd": 2370024500,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "symbol": "USDY",
+      "market_cap_usd": 2363598183,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usd1-wlfi",
+      "symbol": "USD1",
+      "market_cap_usd": 2095297918,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "blackrock-usd-institutional-digital-liquidity-fund",
+      "symbol": "BUIDL",
+      "market_cap_usd": 2084171504,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "pax-gold",
+      "symbol": "PAXG",
+      "market_cap_usd": 1618936550,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "open-usd",
+      "symbol": "OUSD",
+      "market_cap_usd": 1502657913,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "aave",
+      "symbol": "AAVE",
+      "market_cap_usd": 1362039996,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "ethena",
+      "symbol": "ENA",
+      "market_cap_usd": 1273150201,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "usdgo",
+      "symbol": "USDGO",
+      "market_cap_usd": 1060539556,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ethena-staked-usde",
+      "symbol": "SUSDE",
+      "market_cap_usd": 917575146,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "wrapped-solana",
+      "symbol": "WSOL",
+      "market_cap_usd": 799174671,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "superstate-short-duration-us-government-securities-fund-ustb",
+      "symbol": "USTB",
+      "market_cap_usd": 798940436,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "gatechain-token",
+      "symbol": "GT",
+      "market_cap_usd": 717488315,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "sofiusd",
+      "symbol": "SOFID",
+      "market_cap_usd": 711571296,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "janus-henderson-anemoy-aaa-clo-fund",
+      "symbol": "JAAA",
+      "market_cap_usd": 613277039,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "syrupusdc",
+      "symbol": "SYRUPUSDC",
+      "market_cap_usd": 608140016,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "euro-coin",
+      "symbol": "EURC",
+      "market_cap_usd": 521336350,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "injective-protocol",
+      "symbol": "INJ",
+      "market_cap_usd": 482340401,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "pancakeswap-token",
+      "symbol": "CAKE",
+      "market_cap_usd": 463889731,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "payfi-strategy-token-usdc",
+      "symbol": "PSTUSDC",
+      "market_cap_usd": 415538657,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "susdai",
+      "symbol": "SUSDAI",
+      "market_cap_usd": 399811648,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ignition-fbtc",
+      "symbol": "FBTC",
+      "market_cap_usd": 380436078,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "usdtb",
+      "symbol": "USDTB",
+      "market_cap_usd": 320185910,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "starknet",
+      "symbol": "STRK",
+      "market_cap_usd": 314640854,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "ousg",
+      "symbol": "OUSG",
+      "market_cap_usd": 313481741,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "hastra-prime",
+      "symbol": "PRIME",
+      "market_cap_usd": 312294908,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "solv-btc",
+      "symbol": "SOLVBTC",
+      "market_cap_usd": 270708848,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "apxusd",
+      "symbol": "APXUSD",
+      "market_cap_usd": 255750514,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "onyc",
+      "symbol": "ONYC",
+      "market_cap_usd": 250283557,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "re-protocol-reusd",
+      "symbol": "REUSD",
+      "market_cap_usd": 230459998,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "hastra-wrapped-ylds",
+      "symbol": "WYLDS",
+      "market_cap_usd": 227058003,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "olympus",
+      "symbol": "OHM",
+      "market_cap_usd": 218256285,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "lombard-staked-btc",
+      "symbol": "LBTC",
+      "market_cap_usd": 205393891,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "usx",
+      "symbol": "USX",
+      "market_cap_usd": 185407846,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "societe-generale-forge-eurcv",
+      "symbol": "EURCV",
+      "market_cap_usd": 185060581,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "world-liberty-financial",
+      "symbol": "WLFI",
+      "market_cap_usd": 173359560,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "virtual-protocol",
+      "symbol": "VIRTUAL",
+      "market_cap_usd": 170222788,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "nest-blackopal-liquidstone-ii-vault",
+      "symbol": "NOPAL",
+      "market_cap_usd": 166720567,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "gate-wrapped-btc",
+      "symbol": "GTBTC",
+      "market_cap_usd": 162210474,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "agora-dollar",
+      "symbol": "AUSD",
+      "market_cap_usd": 148158230,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "cash-4",
+      "symbol": "CASH",
+      "market_cap_usd": 138415933,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "tbtc",
+      "symbol": "TBTC",
+      "market_cap_usd": 133475689,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "nvidia-xstock",
+      "symbol": "NVDAX",
+      "market_cap_usd": 123846799,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "apyusd",
+      "symbol": "APYUSD",
+      "market_cap_usd": 119680390,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "swissborg",
+      "symbol": "BORG",
+      "market_cap_usd": 114157458,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "hastra-auto",
+      "symbol": "AUTO",
+      "market_cap_usd": 107818533,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "tether-gold-tokens",
+      "symbol": "XAUT0",
+      "market_cap_usd": 106122394,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "circle-xstock",
+      "symbol": "CRCLX",
+      "market_cap_usd": 100066395,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "strategy-pp-variable-xstock",
+      "symbol": "STRCX",
+      "market_cap_usd": 96950376,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "zama",
+      "symbol": "ZAMA",
+      "market_cap_usd": 93897681,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "wrapped-savings-rusd",
+      "symbol": "WSRUSD",
+      "market_cap_usd": 92846319,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "allunity-chf",
+      "symbol": "CHFAU",
+      "market_cap_usd": 89255431,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usd-infra",
+      "symbol": "USD.INFRA",
+      "market_cap_usd": 85310944,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "frax-usd",
+      "symbol": "FRXUSD",
+      "market_cap_usd": 85168559,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "instadapp",
+      "symbol": "FLUID",
+      "market_cap_usd": 83015825,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "basic-attention-token",
+      "symbol": "BAT",
+      "market_cap_usd": 81612633,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "spacex-xstocks",
+      "symbol": "SPCXX",
+      "market_cap_usd": 80877324,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "sp500-xstock",
+      "symbol": "SPYX",
+      "market_cap_usd": 80231240,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "microstrategy-xstock",
+      "symbol": "MSTRX",
+      "market_cap_usd": 80197459,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "apollo-diversified-credit-securitize-fund",
+      "symbol": "ACRED",
+      "market_cap_usd": 76710083,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "nasdaq-xstock",
+      "symbol": "QQQX",
+      "market_cap_usd": 76651568,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "omnibridge-bridged-zcash-solana",
+      "symbol": "ZEC",
+      "market_cap_usd": 75455948,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "chiliz",
+      "symbol": "CHZ",
+      "market_cap_usd": 72334501,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "wrappedm-by-m0",
+      "symbol": "WM",
+      "market_cap_usd": 68524285,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "matrixdock-gold",
+      "symbol": "XAUM",
+      "market_cap_usd": 64626561,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "alphabet-xstock",
+      "symbol": "GOOGLX",
+      "market_cap_usd": 62806938,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "universal-btc",
+      "symbol": "UNIBTC",
+      "market_cap_usd": 62283165,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "vaneck-treasury-fund",
+      "symbol": "VBILL",
+      "market_cap_usd": 61440397,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-core-s-p-500-etf-ondo-tokenized-etf",
+      "symbol": "IVVON",
+      "market_cap_usd": 59819104,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "gala",
+      "symbol": "GALA",
+      "market_cap_usd": 59505771,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "circle-internet-group-ondo-tokenized-stock",
+      "symbol": "CRCLON",
+      "market_cap_usd": 59470157,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "tesla-xstock",
+      "symbol": "TSLAX",
+      "market_cap_usd": 55496772,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "spdr-s-p-500-etf-ondo-tokenized-etf",
+      "symbol": "SPYON",
+      "market_cap_usd": 52820289,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "wrapped-ethereum-sollet",
+      "symbol": "SOETH",
+      "market_cap_usd": 52698505,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "wormhole-bridged-hype",
+      "symbol": "HYPE",
+      "market_cap_usd": 51248474,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "blackrock-daily-reinvestment-stablecoin-reserve-vehicle",
+      "symbol": "BRSRV",
+      "market_cap_usd": 50656482,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "apecoin",
+      "symbol": "APE",
+      "market_cap_usd": 48542893,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "zetachain",
+      "symbol": "ZETA",
+      "market_cap_usd": 48514342,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "peaq-2",
+      "symbol": "PEAQ",
+      "market_cap_usd": 48049834,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "ordinals",
+      "symbol": "ORDI",
+      "market_cap_usd": 43220861,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "invesco-qqq-etf-ondo-tokenized-etf",
+      "symbol": "QQQON",
+      "market_cap_usd": 42247838,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "solv-protocol-solvbtc-bbn",
+      "symbol": "XSOLVBTC",
+      "market_cap_usd": 41602123,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "meta-2-2",
+      "symbol": "META",
+      "market_cap_usd": 39447276,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "jupusd",
+      "symbol": "JUPUSD",
+      "market_cap_usd": 39100704,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "hex-trust-wrapped-xrp",
+      "symbol": "WXRP",
+      "market_cap_usd": 38778810,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "baby-doge-coin",
+      "symbol": "BABYDOGE",
+      "market_cap_usd": 38553513,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "zignaly",
+      "symbol": "ZIG",
+      "market_cap_usd": 38502303,
+      "reason": "outside boundary: primary market is not Solana"
+    },
+    {
+      "id": "strategy-stretch-preferred-ondo-tokenized",
+      "symbol": "STRCON",
+      "market_cap_usd": 38351723,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usdu",
+      "symbol": "USDU",
+      "market_cap_usd": 37584883,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "straitsx-xusd",
+      "symbol": "XUSD",
+      "market_cap_usd": 37187527,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "okx-wrapped-btc",
+      "symbol": "XBTC",
+      "market_cap_usd": 36944777,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "jl-jupusd",
+      "symbol": "JLJUPUSD",
+      "market_cap_usd": 35038934,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "nvidia-ondo-tokenized-stock",
+      "symbol": "NVDAON",
+      "market_cap_usd": 31273848,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "anthropic-xstock",
+      "symbol": "ANTX",
+      "market_cap_usd": 24714353,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-0-3-month-treasury-bond-etf-ondo-tokenized-etf",
+      "symbol": "SGOVON",
+      "market_cap_usd": 24425384,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "tesla-ondo-tokenized-stock",
+      "symbol": "TSLAON",
+      "market_cap_usd": 23948177,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "intel-xstock",
+      "symbol": "INTCX",
+      "market_cap_usd": 23060348,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "micron-technology-ondo-tokenized-stock",
+      "symbol": "MUON",
+      "market_cap_usd": 23016555,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-silver-trust-ondo-tokenized-stock",
+      "symbol": "SLVON",
+      "market_cap_usd": 21721300,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "alphabet-class-a-ondo-tokenized-stock",
+      "symbol": "GOOGLON",
+      "market_cap_usd": 21265858,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "paxos-standard",
+      "symbol": "USDP",
+      "market_cap_usd": 20733855,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "usdpt-western-union",
+      "symbol": "USDPT",
+      "market_cap_usd": 20443374,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "sandisk-corporation-xstock",
+      "symbol": "SNDKX",
+      "market_cap_usd": 19905192,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-20-year-treasury-bond-etf-ondo-tokenized-etf",
+      "symbol": "TLTON",
+      "market_cap_usd": 19647743,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "neuberger-securitize-high-income-tokenized-fund",
+      "symbol": "HINC",
+      "market_cap_usd": 18378951,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "spacex-ondo-tokenized-stock",
+      "symbol": "SPCXON",
+      "market_cap_usd": 17613858,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "hims-hers-health-ondo-tokenized-stock",
+      "symbol": "HIMSON",
+      "market_cap_usd": 17507628,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-core-msci-eafe-etf-ondo-tokenized-etf",
+      "symbol": "IEFAON",
+      "market_cap_usd": 16118303,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "solana-bridged-trx-solana",
+      "symbol": "TRX",
+      "market_cap_usd": 15859199,
+      "reason": "outside boundary: wrapped/bridged representation"
+    },
+    {
+      "id": "hylo-usd",
+      "symbol": "HYUSD",
+      "market_cap_usd": 15635309,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "schuman-europ",
+      "symbol": "EUROP",
+      "market_cap_usd": 14881207,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "ishares-core-us-aggregate-bond-etf-ondo-tokenized-etf",
+      "symbol": "AGGON",
+      "market_cap_usd": 14378948,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "anthropic-ondo-tokenized-stock",
+      "symbol": "ANTON",
+      "market_cap_usd": 14318489,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "microstrategy-ondo-tokenized-stock",
+      "symbol": "MSTRON",
+      "market_cap_usd": 14256752,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    },
+    {
+      "id": "openeden-open-dollar",
+      "symbol": "USDO",
+      "market_cap_usd": 12705948,
+      "reason": "outside boundary: fiat-pegged or tokenised fund/equity"
+    }
+  ],
+  "totals": {
+    "parcels_in_boundary": 126,
+    "parcels_named_on_sheet": 40,
+    "total_mapped_market_cap_usd": 44778788217,
+    "unsurveyed_parcels": 2
+  },
+  "notes": [
+    "Parcel area is proportional to market cap (USD) at survey time.",
+    "Elevation is turnover = 24h volume / market cap.",
+    "Liquid-staking parcels (e.g. JITOSOL, MSOL) subdivide staked SOL; their area overlaps the SOL estate and is not additive supply.",
+    "Parcels with missing/zero 24h volume are hatched 'unsurveyed': elevation unknown, never estimated."
+  ]
+}
