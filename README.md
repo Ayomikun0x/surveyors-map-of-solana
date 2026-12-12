@@ -26,17 +26,25 @@ B.Tech Surveying & Geo-Informatics.
   sit at elevation < 0.005, subdividing the main estate.
 - **2 parcels are unsurveyed** (DSOL, DFDVSOL): they returned no 24h volume, so they are
   hatched on the sheet. A surveyor does not guess elevation.
-- 87 smaller parcels ($2.49B combined) are aggregated into one labelled parcel.
+- 86 smaller parcels ($2.50B combined) are aggregated into one labelled parcel.
 
 ## The daily re-survey
 
 The ecosystem is re-surveyed daily. Each survey freezes a dated snapshot JSON; diffing
 two snapshots publishes a change log — parcels that grew or shrank, elevation changes,
 rank overtakes, parcels entering/leaving the named sheet, and parcels that became
-unsurveyed. The demo change log in `output/change-log.md` diffs two real surveys taken
-two minutes apart on 11 Dec 2026 (total estate +0.11%; FIGHT grew +1.1%; GRASS overtook
-SPX) — proof the mechanism works on live data. Daily intervals produce the richer log
-the format is designed for.
+unsurveyed.
+
+**Second survey (12 December 2026, 09:39 UTC)** — a real 24-hour interval:
+128 parcels, **$45.33B** mapped (**+1.11%** on the day), 40 named and 88 aggregated
+($2.53B), SOL $34.27B / 75.6% with elevation up 0.072 → 0.094, and the same
+2 unsurveyed parcels (DSOL, DFDVSOL). The change log in `output/change-log.md`
+(47 entries) records GRASS as the biggest named gainer (+8.0%, $224M → $242M,
+overtaking TRUMP), OZA +6.0%, TRUMP and USELESS +5.3% each, JTO's elevation
+collapsing 0.306 → 0.115, SKR entering the named sheet at #40 while FIGHT —
+the previous day's highest peak — left it, and seven rank overtakes in all.
+The first survey's two-minute proof diff (estate +0.11%; GRASS overtook SPX)
+is superseded by this daily log.
 
 If the returns are too incomplete to publish honestly (>20% of parcels missing market
 cap), the survey **refuses**: no sheet is drawn, and the refusal is logged. Missing

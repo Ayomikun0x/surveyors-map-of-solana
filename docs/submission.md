@@ -1,12 +1,13 @@
 # Submission pack — Surveyor's Map of Solana
 
-Track: **Analytics / Data & Media** (CoinGecko × Superteam Long Tail)
+Track: **Analytics / Data & Media** (CoinGecko × Superteam Long Tail)  
 Deadline: 15 Dec 2026 23:59 UTC
 
-Links to fill in before submitting:
-- GitHub repo: ____
-- X post (tag @coingecko_api and @superteam): ____
-- Demo video (≤3 min, public link): ____
+## Links
+
+- GitHub repo: https://github.com/Ayomikun0x/surveyors-map-of-solana
+- X post (tag @coingecko_api and @superteam): https://x.com/ajayiayotomiwaa/status/2131464931463872519 (posted 11 Dec 2026)
+- Demo video (≤3 min, public link): https://x.com/ajayiayotomiwaa/status/2131464931463872519 (own-voice demo attached to post 6 of the thread; local file `output/demo-own-voice.mp4`, 2:58)
 
 ## Paste-ready fields
 
@@ -24,58 +25,58 @@ an A3 poster. The ecosystem is re-surveyed daily: each survey freezes a dated sn
 and diffing snapshots publishes a change log — parcels that grew, shrank, overtook
 neighbours, or became unsurveyed. Parcels that return no volume are hatched
 "unsurveyed" — elevation is never estimated — and if returns are too incomplete, the
-survey refuses to publish at all. First survey (11 Dec 2026): 126 parcels, $44.83B
-mapped, SOL alone 75.6% of the estate, peaks at FIGHT/JTO/PENGU, 2 unsurveyed parcels.
+survey refuses to publish at all. First survey (11 Dec 2026, 09:38 UTC): 126 parcels,
+$44.83B mapped, 40 named and 86 aggregated, SOL alone 75.6% of the estate, peaks at
+FIGHT/JTO/PENGU, and 2 unsurveyed parcels. Second survey, exactly a day later
+(12 Dec 2026, 09:39 UTC): 128 parcels, $45.33B mapped (+1.11% on the day), 40 named
+and 88 aggregated, SOL $34.27B / 75.6% with elevation up 0.072 → 0.094, and the same
+2 unsurveyed parcels (DSOL, DFDVSOL). The real 24-hour change log (47 entries)
+records GRASS as the biggest named gainer (+8.0%, $224M → $242M, overtaking TRUMP),
+OZA +6.0%, TRUMP and USELESS +5.3% each, JTO's elevation collapsing 0.306 → 0.115,
+SKR entering the named sheet at #40 and FIGHT — yesterday's highest peak — leaving
+it, plus seven rank overtakes in all.
 
 **How CoinGecko API is used:** CoinGecko Pro API `GET /coins/markets` with
 `category=solana-ecosystem` is the survey datum: market cap sets parcel area, 24h
-volume sets elevation. Every figure on the sheet is computed from the frozen snapshot;
-"Data by CoinGecko" is printed on the sheet, web page and change log.
+volume sets elevation, and the category defines the starting boundary. Every figure on
+the sheet is computed from the frozen snapshot; "Data by CoinGecko" is printed on the
+sheet, web page and change log.
 
 **How Solana is used:** The survey boundary is the Solana ecosystem — SOL, its
 liquid-staking subdivisions and Solana-native protocol/memecoin parcels — re-surveyed
 daily as the ecosystem changes.
 
-## Demo video script (≤3 min)
+**Team / X handle:** @ajayiayotomiwaa
 
-1. **0:00–0:20 Hook.** Full sheet on screen. "This is Solana, surveyed like land.
-   I'm a surveyor — B.Tech Surveying & Geo-Informatics — so I mapped the ecosystem
-   the way we map terrain."
-2. **0:20–0:50 Read the sheet.** Zoom to SOL estate, then the subdivided east.
-   "Area is market cap. SOL is 75.6% of everything. Elevation is turnover: green
-   lowlands barely trade, brown peaks turn over a quarter of their value a day."
-3. **0:50–1:20 Peaks and lowlands.** Pan FIGHT/JTO/PENGU, then BNSOL/JITOSOL.
-   "The peaks are small and restless. The lowlands are staked SOL, elevation near zero."
-4. **1:20–1:45 Honesty.** Zoom to hatched DSOL. "Two parcels returned no volume.
-   A surveyor does not guess — they're hatched unsurveyed. If returns are too
-   incomplete, the survey refuses to publish."
-5. **1:45–2:15 Boundary.** Show snapshot JSON exclusions. "CoinGecko's category
-   includes global stablecoins and wrapped BTC whose market cap isn't Solana's.
-   The boundary excludes them by published rules — all 124 exclusions are recorded."
-6. **2:15–2:45 Re-survey.** Run survey + changelog live. "Re-surveyed daily; the
-   change log publishes what grew, shrank and overtook. Even two minutes apart,
-   GRASS overtook SPX."
-7. **2:45–3:00 Close.** Full sheet + A3 poster. "Print it, pin it, re-survey
-   tomorrow. Surveyor's Map of Solana. Data by CoinGecko."
+## Demo video
 
-The 60-second flyover (`output/flyover.mp4`) can serve as the X post video or be
-extended with the live re-survey segment for the full demo.
+Final local cut: `output/demo.mp4` — 2:33, 1920×1080, H.264 + AAC, Ronan
+voiceover, burned-in subtitles.
 
-## Flyover narration (as recorded)
+1. **0:00–0:09 Hook.** Flyover opening: Solana surveyed like land; surveyor's
+   credentials and parcel concept.
+2. **0:09–0:23 Read the sheet.** Parcels/legend pan: area, elevation, scale,
+   grid references, north point and title block.
+3. **0:23–0:37 First survey.** Frozen-record card: 126 parcels, $44.83B,
+   40 named, 86 aggregated, 2 unsurveyed.
+4. **0:37–0:51 SOL estate.** Map zoom: SOL $33.88B / 75.6%; PUMP next at $821M.
+5. **0:51–1:05 Peaks.** Peaks screenshot and evidence card: FIGHT 60.3%,
+   JTO 30.6%, PENGU 27.5% daily turnover; activity is not safety.
+6. **1:05–1:17 Lowlands.** Map pan: BNSOL/JUPSOL near 0.3% turnover and the
+   liquid-staking overlap warning.
+7. **1:17–1:31 Honest gaps.** Hatched DSOL/DFDVSOL; no guessed elevation;
+   refusal rule if >20% of parcels lack market cap.
+8. **1:31–1:46 Boundary.** Boundary card: 124 exclusions, each recorded with
+   its reason.
+9. **1:46–2:00 CoinGecko datum.** Endpoint and field mapping; dated frozen
+   snapshot and attribution.
+10. **2:00–2:15 Daily re-survey.** Change-log card: two-minute proof run,
+    estate +0.11%, GRASS overtook SPX.
+11. **2:15–2:25 Outputs.** A3 poster and web sheet with parcel table/grid refs.
+12. **2:25–2:33 Close.** Flyover pull-back: "Print it, pin it, and re-survey
+    tomorrow… Data by CoinGecko."
 
-1. This is Solana, surveyed like land. One hundred and twenty-six parcels,
-   forty-four point eight billion dollars of mapped estate.
-2. One estate dominates the sheet. SOL holds thirty-three point nine billion —
-   three quarters of everything inside the boundary.
-3. Area is market cap. Elevation is turnover: how much of a parcel trades in a
-   day. Green is lowland. Brown is high ground.
-4. The peaks are small and restless. FIGHT turns over sixty percent of its
-   value daily. Jito and Pengu stand above a quarter.
-5. The lowlands barely move. Staked-SOL parcels subdivide the main estate —
-   quiet ground, elevation near zero.
-6. Two parcels returned no volume at all. A surveyor does not guess. They are
-   hatched, and marked unsurveyed.
-7. Eighty-seven smaller parcels share the remaining ground, aggregated and
-   labelled as such.
-8. Re-surveyed daily, every change is published. Already, Grass has overtaken
-   SPX. This is the Surveyor's Map of Solana. Data by CoinGecko.
+## X thread
+
+Ready to post from `docs/x-thread.md` (6 posts, attachments specified per post).
+Post it, then paste the first post's URL into the X link placeholder above.

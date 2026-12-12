@@ -191,7 +191,7 @@ def render(snapshot):
                 if w - 2 * inset > 24 and h - 2 * inset > 24:
                     d.rounded_rectangle(
                         [x + inset, y + inset, x + w - inset, y + h - inset],
-                        radius=min(60, inset), outline=(96, 70, 44, 110), width=3)
+                        radius=max(1, min(60, inset, (w - 2 * inset) / 2 - 2, (h - 2 * inset) / 2 - 2)), outline=(96, 70, 44, 110), width=3)
         if not p["surveyed"] and not is_agg:
             hatch(d, (x, y, w, h))
         if is_agg:  # stipple
