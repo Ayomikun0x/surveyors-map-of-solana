@@ -46,6 +46,15 @@ the previous day's highest peak — left it, and seven rank overtakes in all.
 The first survey's two-minute proof diff (estate +0.11%; GRASS overtook SPX)
 is superseded by this daily log.
 
+**Third survey (13 December 2026, 09:38 UTC)** — another 24-hour interval:
+128 parcels, **$45.68B** mapped (**+0.77%** on the day), 40 named and 88 aggregated
+($2.55B), SOL $34.48B / 75.5% with elevation down 0.094 → 0.049, and the same
+2 unsurveyed parcels (DSOL, DFDVSOL). The change log in `output/change-log.md`
+(47 entries) records JUP as the biggest named gainer (+6.8%, $642M → $685M),
+PUMP +5.8% ($809M → $856M), GRASS the biggest named shrinker (-3.4%,
+$242M → $234M) as TRUMP overtook it back, FIGHT re-entering the named sheet at
+#37 while SKR left it, JLP overtaking JITOSOL, and five rank overtakes in all.
+
 If the returns are too incomplete to publish honestly (>20% of parcels missing market
 cap), the survey **refuses**: no sheet is drawn, and the refusal is logged. Missing
 volume never blocks publication — the parcel is hatched "unsurveyed" instead.

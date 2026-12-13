@@ -1,54 +1,54 @@
 # Re-survey change log
 
-From 2026-12-11T09:38:10.867570+00:00 to 2026-12-12T09:39:01.086968+00:00.
-Total mapped estate $44.83B → $45.33B (+1.11%).
+From 2026-12-12T09:39:01.086968+00:00 to 2026-12-13T09:38:20.696057+00:00.
+Total mapped estate $45.33B → $45.68B (+0.77%).
 
-- SOL grew +1.2% ($33.88B → $34.27B).
-- SOL elevation 0.072 → 0.094 (+30%).
-- PUMP shrank -1.5% ($821M → $809M).
-- JUP grew +1.6% ($631M → $642M).
-- RENDER shrank -1.4% ($595M → $587M).
-- JITOSOL elevation 0.018 → 0.028 (+56%).
-- BNSOL elevation 0.003 → 0.001 (-74%).
-- PYTH grew +1.8% ($320M → $326M).
-- RAY shrank -1.5% ($310M → $305M).
-- JUPSOL grew +1.2% ($273M → $276M).
-- GRASS grew +8.0% ($224M → $242M).
-- GRASS elevation 0.099 → 0.071 (-28%).
-- TRUMP grew +5.3% ($228M → $240M).
-- PENGU elevation 0.275 → 0.178 (-35%).
-- BONK grew +3.0% ($161M → $166M).
-- BP grew +4.2% ($148M → $154M).
-- SOON grew +2.4% ($150M → $154M).
-- GEOD shrank -1.1% ($143M → $142M).
-- GEOD elevation 0.006 → 0.004 (-34%).
-- ZBCN grew +4.1% ($131M → $136M).
-- MSOL grew +1.3% ($125M → $126M).
-- MSOL elevation 0.005 → 0.004 (-30%).
-- CARDS grew +2.5% ($116M → $119M).
-- KMNO grew +2.1% ($111M → $114M).
-- WIF shrank -1.5% ($114M → $112M).
-- PSOL grew +2.1% ($95M → $97M).
-- PSOL elevation 0.001 → 0.003 (+193%).
-- BC elevation 0.001 → 0.001 (+27%).
-- MET shrank -1.6% ($95M → $93M).
-- OZA grew +6.0% ($85M → $90M).
-- DBR grew +1.4% ($86M → $88M).
-- YZY elevation 0.002 → 0.000 (-100%).
-- JTO grew +3.1% ($82M → $84M).
-- JTO elevation 0.306 → 0.115 (-62%).
-- USELESS grew +5.3% ($74M → $78M).
-- VSOL elevation 0.000 → 0.000 (+1173%).
-- JSOL grew +1.3% ($73M → $74M).
-- NPC grew +2.0% ($65M → $67M).
-- SKR entered the named sheet at #40 ($64M).
-- FIGHT left the named sheet (was #39).
-- GRASS overtook TRUMP (now #12 vs #13).
-- BP overtook SOON (now #18 vs #19).
-- KMNO overtook WIF (now #24 vs #25).
-- PSOL overtook BC (now #28 vs #29).
-- OZA overtook DBR (now #31 vs #32).
-- OZA overtook YZY (now #31 vs #33).
-- USELESS overtook 2Z (now #35 vs #36).
+- SOL elevation 0.094 → 0.049 (-48%).
+- PUMP grew +5.8% ($809M → $856M).
+- JUP grew +6.8% ($642M → $685M).
+- RENDER grew +1.5% ($587M → $596M).
+- JLP elevation 0.009 → 0.003 (-67%).
+- JITOSOL elevation 0.028 → 0.011 (-59%).
+- BNSOL shrank -2.0% ($515M → $504M).
+- BNSOL elevation 0.001 → 0.000 (-61%).
+- PYTH grew +1.4% ($326M → $330M).
+- PYTH elevation 0.032 → 0.022 (-31%).
+- JUPSOL elevation 0.003 → 0.002 (-32%).
+- TRUMP grew +1.4% ($240M → $243M).
+- GRASS shrank -3.4% ($242M → $234M).
+- GRASS elevation 0.071 → 0.048 (-32%).
+- SPX grew +1.4% ($221M → $224M).
+- PENGU grew +2.3% ($201M → $206M).
+- SOON shrank -2.0% ($154M → $150M).
+- GEOD elevation 0.004 → 0.002 (-50%).
+- MSOL elevation 0.004 → 0.002 (-48%).
+- CARDS grew +1.5% ($119M → $121M).
+- KMNO grew +1.6% ($114M → $115M).
+- WIF grew +1.4% ($112M → $114M).
+- WIF elevation 0.205 → 0.141 (-31%).
+- INF elevation 0.002 → 0.001 (-33%).
+- AXYC elevation 0.001 → 0.001 (+26%).
+- PSOL elevation 0.003 → 0.006 (+96%).
+- BC shrank -1.1% ($95M → $94M).
+- BC elevation 0.001 → 0.001 (+30%).
+- MET shrank -2.7% ($93M → $90M).
+- OZA shrank -1.7% ($90M → $88M).
+- OZA elevation 0.000 → 0.000 (-36%).
+- DBR elevation 0.017 → 0.009 (-47%).
+- JTO grew +3.0% ($84M → $87M).
+- YZY elevation 0.000 → 0.000 (-60%).
+- VSOL elevation 0.000 → 0.000 (-90%).
+- FIGHT entered the named sheet at #37 ($74M).
+- JSOL elevation 0.000 → 0.000 (-26%).
+- 2Z shrank -3.1% ($75M → $73M).
+- 2Z elevation 0.029 → 0.019 (-35%).
+- NPC grew +2.4% ($67M → $68M).
+- NPC elevation 0.013 → 0.007 (-46%).
+- SKR left the named sheet (was #40).
+- JLP overtook JITOSOL (now #5 vs #6).
+- TRUMP overtook GRASS (now #12 vs #13).
+- JTO overtook YZY (now #33 vs #34).
+- VSOL overtook 2Z (now #36 vs #39).
+- JSOL overtook 2Z (now #38 vs #39).
 
 Data by CoinGecko. Only measured values are reported; nothing is interpolated.

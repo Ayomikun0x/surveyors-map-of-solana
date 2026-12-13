@@ -35,6 +35,13 @@ records GRASS as the biggest named gainer (+8.0%, $224M → $242M, overtaking TR
 OZA +6.0%, TRUMP and USELESS +5.3% each, JTO's elevation collapsing 0.306 → 0.115,
 SKR entering the named sheet at #40 and FIGHT — yesterday's highest peak — leaving
 it, plus seven rank overtakes in all.
+Third survey (13 Dec 2026, 09:38 UTC): 128 parcels, $45.68B mapped
+(+0.77% on the day), 40 named and 88 aggregated, SOL $34.48B / 75.5% with
+elevation down 0.094 → 0.049, and the same 2 unsurveyed parcels (DSOL, DFDVSOL).
+The change log (47 entries) records JUP as the biggest named gainer (+6.8%,
+$642M → $685M), PUMP +5.8%, GRASS -3.4% as TRUMP overtook it back, FIGHT
+re-entering the named sheet at #37 while SKR left it, JLP overtaking JITOSOL,
+and five rank overtakes in all.
 
 **How CoinGecko API is used:** CoinGecko Pro API `GET /coins/markets` with
 `category=solana-ecosystem` is the survey datum: market cap sets parcel area, 24h
