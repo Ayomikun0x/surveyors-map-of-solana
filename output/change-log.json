@@ -1,284 +1,313 @@
 {
-  "from_utc": "2026-12-12T09:39:01.086968+00:00",
-  "to_utc": "2026-12-13T09:38:20.696057+00:00",
-  "total_mapped_old_usd": 45326204061,
-  "total_mapped_new_usd": 45676238513,
-  "total_change_pct": 0.77,
+  "from_utc": "2026-12-13T09:38:20.696057+00:00",
+  "to_utc": "2026-12-14T09:39:16.171863+00:00",
+  "total_mapped_old_usd": 45676238513,
+  "total_mapped_new_usd": 45036187724,
+  "total_change_pct": -1.4,
   "entries": [
     {
-      "type": "elevation",
+      "type": "shrank",
       "symbol": "SOL",
-      "pct": -47.7,
-      "detail": "SOL elevation 0.094 \u2192 0.049 (-48%)."
+      "pct": -1.4,
+      "detail": "SOL shrank -1.4% ($34.48B \u2192 $34.00B)."
     },
     {
-      "type": "grew",
-      "symbol": "PUMP",
-      "pct": 5.79,
-      "detail": "PUMP grew +5.8% ($809M \u2192 $856M)."
-    },
-    {
-      "type": "grew",
+      "type": "shrank",
       "symbol": "JUP",
-      "pct": 6.79,
-      "detail": "JUP grew +6.8% ($642M \u2192 $685M)."
+      "pct": -3.01,
+      "detail": "JUP shrank -3.0% ($685M \u2192 $665M)."
     },
     {
-      "type": "grew",
+      "type": "shrank",
       "symbol": "RENDER",
-      "pct": 1.54,
-      "detail": "RENDER grew +1.5% ($587M \u2192 $596M)."
+      "pct": -1.79,
+      "detail": "RENDER shrank -1.8% ($596M \u2192 $585M)."
     },
     {
-      "type": "elevation",
-      "symbol": "JLP",
-      "pct": -67.2,
-      "detail": "JLP elevation 0.009 \u2192 0.003 (-67%)."
+      "type": "shrank",
+      "symbol": "JITOSOL",
+      "pct": -1.35,
+      "detail": "JITOSOL shrank -1.4% ($579M \u2192 $572M)."
     },
     {
       "type": "elevation",
       "symbol": "JITOSOL",
-      "pct": -59.5,
-      "detail": "JITOSOL elevation 0.028 \u2192 0.011 (-59%)."
+      "pct": 26.3,
+      "detail": "JITOSOL elevation 0.011 \u2192 0.014 (+26%)."
     },
     {
       "type": "shrank",
       "symbol": "BNSOL",
-      "pct": -2.04,
-      "detail": "BNSOL shrank -2.0% ($515M \u2192 $504M)."
+      "pct": -1.69,
+      "detail": "BNSOL shrank -1.7% ($504M \u2192 $496M)."
     },
     {
       "type": "elevation",
       "symbol": "BNSOL",
-      "pct": -60.7,
-      "detail": "BNSOL elevation 0.001 \u2192 0.000 (-61%)."
+      "pct": 248.9,
+      "detail": "BNSOL elevation 0.000 \u2192 0.001 (+249%)."
     },
     {
-      "type": "grew",
-      "symbol": "PYTH",
-      "pct": 1.45,
-      "detail": "PYTH grew +1.4% ($326M \u2192 $330M)."
+      "type": "shrank",
+      "symbol": "RAY",
+      "pct": -2.37,
+      "detail": "RAY shrank -2.4% ($304M \u2192 $297M)."
     },
     {
-      "type": "elevation",
-      "symbol": "PYTH",
-      "pct": -31.4,
-      "detail": "PYTH elevation 0.032 \u2192 0.022 (-31%)."
-    },
-    {
-      "type": "elevation",
+      "type": "shrank",
       "symbol": "JUPSOL",
-      "pct": -31.5,
-      "detail": "JUPSOL elevation 0.003 \u2192 0.002 (-32%)."
+      "pct": -1.45,
+      "detail": "JUPSOL shrank -1.5% ($278M \u2192 $274M)."
     },
     {
       "type": "grew",
       "symbol": "TRUMP",
-      "pct": 1.4,
-      "detail": "TRUMP grew +1.4% ($240M \u2192 $243M)."
+      "pct": 4.77,
+      "detail": "TRUMP grew +4.8% ($243M \u2192 $255M)."
+    },
+    {
+      "type": "elevation",
+      "symbol": "TRUMP",
+      "pct": 29.0,
+      "detail": "TRUMP elevation 0.197 \u2192 0.254 (+29%)."
     },
     {
       "type": "shrank",
       "symbol": "GRASS",
-      "pct": -3.35,
-      "detail": "GRASS shrank -3.4% ($242M \u2192 $234M)."
+      "pct": -1.93,
+      "detail": "GRASS shrank -1.9% ($234M \u2192 $230M)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "SPX",
+      "pct": -2.43,
+      "detail": "SPX shrank -2.4% ($224M \u2192 $218M)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "PENGU",
+      "pct": -2.51,
+      "detail": "PENGU shrank -2.5% ($206M \u2192 $201M)."
     },
     {
       "type": "elevation",
-      "symbol": "GRASS",
-      "pct": -31.8,
-      "detail": "GRASS elevation 0.071 \u2192 0.048 (-32%)."
-    },
-    {
-      "type": "grew",
-      "symbol": "SPX",
-      "pct": 1.42,
-      "detail": "SPX grew +1.4% ($221M \u2192 $224M)."
-    },
-    {
-      "type": "grew",
       "symbol": "PENGU",
-      "pct": 2.34,
-      "detail": "PENGU grew +2.3% ($201M \u2192 $206M)."
+      "pct": 124.2,
+      "detail": "PENGU elevation 0.184 \u2192 0.412 (+124%)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "BONK",
+      "pct": -1.5,
+      "detail": "BONK shrank -1.5% ($167M \u2192 $165M)."
     },
     {
       "type": "shrank",
       "symbol": "SOON",
-      "pct": -2.05,
-      "detail": "SOON shrank -2.0% ($154M \u2192 $150M)."
+      "pct": -1.45,
+      "detail": "SOON shrank -1.5% ($150M \u2192 $148M)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "BP",
+      "pct": -11.64,
+      "detail": "BP shrank -11.6% ($154M \u2192 $136M)."
     },
     {
       "type": "elevation",
-      "symbol": "GEOD",
-      "pct": -49.6,
-      "detail": "GEOD elevation 0.004 \u2192 0.002 (-50%)."
+      "symbol": "BP",
+      "pct": 74.0,
+      "detail": "BP elevation 0.011 \u2192 0.019 (+74%)."
     },
     {
-      "type": "elevation",
+      "type": "shrank",
+      "symbol": "ZBCN",
+      "pct": -4.44,
+      "detail": "ZBCN shrank -4.4% ($137M \u2192 $131M)."
+    },
+    {
+      "type": "shrank",
       "symbol": "MSOL",
-      "pct": -48.3,
-      "detail": "MSOL elevation 0.004 \u2192 0.002 (-48%)."
+      "pct": -1.37,
+      "detail": "MSOL shrank -1.4% ($127M \u2192 $125M)."
     },
     {
       "type": "grew",
       "symbol": "CARDS",
-      "pct": 1.46,
-      "detail": "CARDS grew +1.5% ($119M \u2192 $121M)."
+      "pct": 2.91,
+      "detail": "CARDS grew +2.9% ($121M \u2192 $125M)."
     },
     {
-      "type": "grew",
+      "type": "shrank",
       "symbol": "KMNO",
-      "pct": 1.63,
-      "detail": "KMNO grew +1.6% ($114M \u2192 $115M)."
+      "pct": -1.65,
+      "detail": "KMNO shrank -1.7% ($115M \u2192 $114M)."
     },
     {
-      "type": "grew",
-      "symbol": "WIF",
-      "pct": 1.35,
-      "detail": "WIF grew +1.4% ($112M \u2192 $114M)."
-    },
-    {
-      "type": "elevation",
-      "symbol": "WIF",
-      "pct": -31.0,
-      "detail": "WIF elevation 0.205 \u2192 0.141 (-31%)."
+      "type": "shrank",
+      "symbol": "INF",
+      "pct": -1.18,
+      "detail": "INF shrank -1.2% ($105M \u2192 $104M)."
     },
     {
       "type": "elevation",
       "symbol": "INF",
-      "pct": -33.0,
-      "detail": "INF elevation 0.002 \u2192 0.001 (-33%)."
+      "pct": -27.5,
+      "detail": "INF elevation 0.001 \u2192 0.001 (-27%)."
     },
     {
-      "type": "elevation",
-      "symbol": "AXYC",
-      "pct": 26.4,
-      "detail": "AXYC elevation 0.001 \u2192 0.001 (+26%)."
+      "type": "shrank",
+      "symbol": "PSOL",
+      "pct": -1.09,
+      "detail": "PSOL shrank -1.1% ($98M \u2192 $96M)."
     },
     {
       "type": "elevation",
       "symbol": "PSOL",
-      "pct": 95.6,
-      "detail": "PSOL elevation 0.003 \u2192 0.006 (+96%)."
-    },
-    {
-      "type": "shrank",
-      "symbol": "BC",
-      "pct": -1.11,
-      "detail": "BC shrank -1.1% ($95M \u2192 $94M)."
+      "pct": -25.7,
+      "detail": "PSOL elevation 0.006 \u2192 0.005 (-26%)."
     },
     {
       "type": "elevation",
       "symbol": "BC",
-      "pct": 30.0,
-      "detail": "BC elevation 0.001 \u2192 0.001 (+30%)."
+      "pct": -45.4,
+      "detail": "BC elevation 0.001 \u2192 0.001 (-45%)."
     },
     {
-      "type": "shrank",
-      "symbol": "MET",
-      "pct": -2.73,
-      "detail": "MET shrank -2.7% ($93M \u2192 $90M)."
-    },
-    {
-      "type": "shrank",
-      "symbol": "OZA",
-      "pct": -1.69,
-      "detail": "OZA shrank -1.7% ($90M \u2192 $88M)."
-    },
-    {
-      "type": "elevation",
-      "symbol": "OZA",
-      "pct": -36.4,
-      "detail": "OZA elevation 0.000 \u2192 0.000 (-36%)."
+      "type": "grew",
+      "symbol": "DBR",
+      "pct": 2.61,
+      "detail": "DBR grew +2.6% ($88M \u2192 $90M)."
     },
     {
       "type": "elevation",
       "symbol": "DBR",
-      "pct": -46.8,
-      "detail": "DBR elevation 0.017 \u2192 0.009 (-47%)."
+      "pct": -30.7,
+      "detail": "DBR elevation 0.009 \u2192 0.006 (-31%)."
     },
     {
       "type": "grew",
-      "symbol": "JTO",
-      "pct": 2.98,
-      "detail": "JTO grew +3.0% ($84M \u2192 $87M)."
+      "symbol": "YZY",
+      "pct": 2.03,
+      "detail": "YZY grew +2.0% ($86M \u2192 $88M)."
     },
     {
       "type": "elevation",
       "symbol": "YZY",
-      "pct": -60.2,
-      "detail": "YZY elevation 0.000 \u2192 0.000 (-60%)."
+      "pct": -75.6,
+      "detail": "YZY elevation 0.000 \u2192 0.000 (-76%)."
+    },
+    {
+      "type": "elevation",
+      "symbol": "JTO",
+      "pct": 44.9,
+      "detail": "JTO elevation 0.102 \u2192 0.148 (+45%)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "OZA",
+      "pct": -3.04,
+      "detail": "OZA shrank -3.0% ($88M \u2192 $85M)."
+    },
+    {
+      "type": "grew",
+      "symbol": "USELESS",
+      "pct": 1.66,
+      "detail": "USELESS grew +1.7% ($78M \u2192 $79M)."
+    },
+    {
+      "type": "grew",
+      "symbol": "FIGHT",
+      "pct": 3.34,
+      "detail": "FIGHT grew +3.3% ($74M \u2192 $77M)."
+    },
+    {
+      "type": "elevation",
+      "symbol": "FIGHT",
+      "pct": -50.4,
+      "detail": "FIGHT elevation 0.450 \u2192 0.223 (-50%)."
+    },
+    {
+      "type": "shrank",
+      "symbol": "VSOL",
+      "pct": -1.36,
+      "detail": "VSOL shrank -1.4% ($75M \u2192 $74M)."
     },
     {
       "type": "elevation",
       "symbol": "VSOL",
-      "pct": -90.4,
-      "detail": "VSOL elevation 0.000 \u2192 0.000 (-90%)."
-    },
-    {
-      "type": "entered_sheet",
-      "symbol": "FIGHT",
-      "detail": "FIGHT entered the named sheet at #37 ($74M)."
+      "pct": -67.0,
+      "detail": "VSOL elevation 0.000 \u2192 0.000 (-67%)."
     },
     {
       "type": "elevation",
       "symbol": "JSOL",
-      "pct": -25.6,
-      "detail": "JSOL elevation 0.000 \u2192 0.000 (-26%)."
+      "pct": 6145.3,
+      "detail": "JSOL elevation 0.000 \u2192 0.000 (+6145%)."
     },
     {
       "type": "shrank",
       "symbol": "2Z",
-      "pct": -3.12,
-      "detail": "2Z shrank -3.1% ($75M \u2192 $73M)."
+      "pct": -1.74,
+      "detail": "2Z shrank -1.7% ($73M \u2192 $71M)."
     },
     {
       "type": "elevation",
       "symbol": "2Z",
-      "pct": -35.4,
-      "detail": "2Z elevation 0.029 \u2192 0.019 (-35%)."
+      "pct": -29.6,
+      "detail": "2Z elevation 0.019 \u2192 0.013 (-30%)."
     },
     {
       "type": "grew",
       "symbol": "NPC",
-      "pct": 2.38,
-      "detail": "NPC grew +2.4% ($67M \u2192 $68M)."
+      "pct": 3.34,
+      "detail": "NPC grew +3.3% ($68M \u2192 $71M)."
     },
     {
       "type": "elevation",
       "symbol": "NPC",
-      "pct": -45.5,
-      "detail": "NPC elevation 0.013 \u2192 0.007 (-46%)."
-    },
-    {
-      "type": "left_sheet",
-      "symbol": "SKR",
-      "detail": "SKR left the named sheet (was #40)."
+      "pct": 50.2,
+      "detail": "NPC elevation 0.007 \u2192 0.011 (+50%)."
     },
     {
       "type": "overtook",
-      "symbol": "JLP",
-      "detail": "JLP overtook JITOSOL (now #5 vs #6)."
+      "symbol": "SOON",
+      "detail": "SOON overtook BP (now #18 vs #20)."
     },
     {
       "type": "overtook",
-      "symbol": "TRUMP",
-      "detail": "TRUMP overtook GRASS (now #12 vs #13)."
+      "symbol": "GEOD",
+      "detail": "GEOD overtook BP (now #19 vs #20)."
+    },
+    {
+      "type": "overtook",
+      "symbol": "DBR",
+      "detail": "DBR overtook MET (now #30 vs #31)."
+    },
+    {
+      "type": "overtook",
+      "symbol": "DBR",
+      "detail": "DBR overtook OZA (now #30 vs #34)."
+    },
+    {
+      "type": "overtook",
+      "symbol": "YZY",
+      "detail": "YZY overtook JTO (now #32 vs #33)."
+    },
+    {
+      "type": "overtook",
+      "symbol": "YZY",
+      "detail": "YZY overtook OZA (now #32 vs #34)."
     },
     {
       "type": "overtook",
       "symbol": "JTO",
-      "detail": "JTO overtook YZY (now #33 vs #34)."
+      "detail": "JTO overtook OZA (now #33 vs #34)."
     },
     {
       "type": "overtook",
-      "symbol": "VSOL",
-      "detail": "VSOL overtook 2Z (now #36 vs #39)."
-    },
-    {
-      "type": "overtook",
-      "symbol": "JSOL",
-      "detail": "JSOL overtook 2Z (now #38 vs #39)."
+      "symbol": "FIGHT",
+      "detail": "FIGHT overtook VSOL (now #36 vs #37)."
     }
   ]
 }

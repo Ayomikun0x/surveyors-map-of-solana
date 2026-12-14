@@ -1,54 +1,59 @@
 # Re-survey change log
 
-From 2026-12-12T09:39:01.086968+00:00 to 2026-12-13T09:38:20.696057+00:00.
-Total mapped estate $45.33B → $45.68B (+0.77%).
+From 2026-12-13T09:38:20.696057+00:00 to 2026-12-14T09:39:16.171863+00:00.
+Total mapped estate $45.68B → $45.04B (-1.40%).
 
-- SOL elevation 0.094 → 0.049 (-48%).
-- PUMP grew +5.8% ($809M → $856M).
-- JUP grew +6.8% ($642M → $685M).
-- RENDER grew +1.5% ($587M → $596M).
-- JLP elevation 0.009 → 0.003 (-67%).
-- JITOSOL elevation 0.028 → 0.011 (-59%).
-- BNSOL shrank -2.0% ($515M → $504M).
-- BNSOL elevation 0.001 → 0.000 (-61%).
-- PYTH grew +1.4% ($326M → $330M).
-- PYTH elevation 0.032 → 0.022 (-31%).
-- JUPSOL elevation 0.003 → 0.002 (-32%).
-- TRUMP grew +1.4% ($240M → $243M).
-- GRASS shrank -3.4% ($242M → $234M).
-- GRASS elevation 0.071 → 0.048 (-32%).
-- SPX grew +1.4% ($221M → $224M).
-- PENGU grew +2.3% ($201M → $206M).
-- SOON shrank -2.0% ($154M → $150M).
-- GEOD elevation 0.004 → 0.002 (-50%).
-- MSOL elevation 0.004 → 0.002 (-48%).
-- CARDS grew +1.5% ($119M → $121M).
-- KMNO grew +1.6% ($114M → $115M).
-- WIF grew +1.4% ($112M → $114M).
-- WIF elevation 0.205 → 0.141 (-31%).
-- INF elevation 0.002 → 0.001 (-33%).
-- AXYC elevation 0.001 → 0.001 (+26%).
-- PSOL elevation 0.003 → 0.006 (+96%).
-- BC shrank -1.1% ($95M → $94M).
-- BC elevation 0.001 → 0.001 (+30%).
-- MET shrank -2.7% ($93M → $90M).
-- OZA shrank -1.7% ($90M → $88M).
-- OZA elevation 0.000 → 0.000 (-36%).
-- DBR elevation 0.017 → 0.009 (-47%).
-- JTO grew +3.0% ($84M → $87M).
-- YZY elevation 0.000 → 0.000 (-60%).
-- VSOL elevation 0.000 → 0.000 (-90%).
-- FIGHT entered the named sheet at #37 ($74M).
-- JSOL elevation 0.000 → 0.000 (-26%).
-- 2Z shrank -3.1% ($75M → $73M).
-- 2Z elevation 0.029 → 0.019 (-35%).
-- NPC grew +2.4% ($67M → $68M).
-- NPC elevation 0.013 → 0.007 (-46%).
-- SKR left the named sheet (was #40).
-- JLP overtook JITOSOL (now #5 vs #6).
-- TRUMP overtook GRASS (now #12 vs #13).
-- JTO overtook YZY (now #33 vs #34).
-- VSOL overtook 2Z (now #36 vs #39).
-- JSOL overtook 2Z (now #38 vs #39).
+- SOL shrank -1.4% ($34.48B → $34.00B).
+- JUP shrank -3.0% ($685M → $665M).
+- RENDER shrank -1.8% ($596M → $585M).
+- JITOSOL shrank -1.4% ($579M → $572M).
+- JITOSOL elevation 0.011 → 0.014 (+26%).
+- BNSOL shrank -1.7% ($504M → $496M).
+- BNSOL elevation 0.000 → 0.001 (+249%).
+- RAY shrank -2.4% ($304M → $297M).
+- JUPSOL shrank -1.5% ($278M → $274M).
+- TRUMP grew +4.8% ($243M → $255M).
+- TRUMP elevation 0.197 → 0.254 (+29%).
+- GRASS shrank -1.9% ($234M → $230M).
+- SPX shrank -2.4% ($224M → $218M).
+- PENGU shrank -2.5% ($206M → $201M).
+- PENGU elevation 0.184 → 0.412 (+124%).
+- BONK shrank -1.5% ($167M → $165M).
+- SOON shrank -1.5% ($150M → $148M).
+- BP shrank -11.6% ($154M → $136M).
+- BP elevation 0.011 → 0.019 (+74%).
+- ZBCN shrank -4.4% ($137M → $131M).
+- MSOL shrank -1.4% ($127M → $125M).
+- CARDS grew +2.9% ($121M → $125M).
+- KMNO shrank -1.7% ($115M → $114M).
+- INF shrank -1.2% ($105M → $104M).
+- INF elevation 0.001 → 0.001 (-27%).
+- PSOL shrank -1.1% ($98M → $96M).
+- PSOL elevation 0.006 → 0.005 (-26%).
+- BC elevation 0.001 → 0.001 (-45%).
+- DBR grew +2.6% ($88M → $90M).
+- DBR elevation 0.009 → 0.006 (-31%).
+- YZY grew +2.0% ($86M → $88M).
+- YZY elevation 0.000 → 0.000 (-76%).
+- JTO elevation 0.102 → 0.148 (+45%).
+- OZA shrank -3.0% ($88M → $85M).
+- USELESS grew +1.7% ($78M → $79M).
+- FIGHT grew +3.3% ($74M → $77M).
+- FIGHT elevation 0.450 → 0.223 (-50%).
+- VSOL shrank -1.4% ($75M → $74M).
+- VSOL elevation 0.000 → 0.000 (-67%).
+- JSOL elevation 0.000 → 0.000 (+6145%).
+- 2Z shrank -1.7% ($73M → $71M).
+- 2Z elevation 0.019 → 0.013 (-30%).
+- NPC grew +3.3% ($68M → $71M).
+- NPC elevation 0.007 → 0.011 (+50%).
+- SOON overtook BP (now #18 vs #20).
+- GEOD overtook BP (now #19 vs #20).
+- DBR overtook MET (now #30 vs #31).
+- DBR overtook OZA (now #30 vs #34).
+- YZY overtook JTO (now #32 vs #33).
+- YZY overtook OZA (now #32 vs #34).
+- JTO overtook OZA (now #33 vs #34).
+- FIGHT overtook VSOL (now #36 vs #37).
 
 Data by CoinGecko. Only measured values are reported; nothing is interpolated.
